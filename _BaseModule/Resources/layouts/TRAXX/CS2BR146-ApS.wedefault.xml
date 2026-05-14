@@ -1,0 +1,228 @@
+<WELayout>
+  <children>
+    <self itemName="Front">
+      <transform alignment="Left" arrayAxisOrder="XYZ">
+        <offsetPosition x="0" y="0" z="0" />
+        <offsetRotation x="-0" y="0" z="0" />
+        <scale x="1" y="1" z="1" />
+        <mustDraw>1</mustDraw>
+        <instanceCount>-1</instanceCount>
+        <arraySpacingData />
+        <arrayInstancesData>
+          <defaultValue x="1" y="1" z="1" />
+        </arrayInstancesData>
+      </transform>
+      <matrixTransform />
+    </self>
+    <children>
+      <self itemName="Line Number">
+        <transform alignment="Left" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
+          <offsetPosition x="0.645" y="3.57" z="8.06" />
+          <offsetRotation x="-0" y="0" z="0" />
+          <scale x="0.15" y="0.15" z="1" />
+          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled">1</mustDraw>
+          <instanceCount>-1</instanceCount>
+          <arraySpacingData />
+          <arrayInstancesData>
+            <defaultValue x="1" y="1" z="1" />
+          </arrayInstancesData>
+        </transform>
+        <textMesh fontName="K45WE_PTVehicleModule:TrainBlindFont" rescaleHeightOnTextOverflow="true">
+          <text formulae="Game.Vehicles.Controller;m_Controller/&amp;BelzontWE.Builtin.WEVehicleFn;GetTransportLineNumber">RE22</text>
+          <MaxWidthMeters>0.45</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+          <color>408F1CFF</color>
+          <emissiveColor>72FF32FF</emissiveColor>
+          <metallic>0</metallic>
+          <smoothness>0</smoothness>
+          <emissiveIntensity>0.2589254</emissiveIntensity>
+          <emissiveExposureWeight>0</emissiveExposureWeight>
+          <coatStrength>0</coatStrength>
+          <colorMask1>FFFFFF</colorMask1>
+          <colorMask2>FFFFFF</colorMask2>
+          <colorMask3>FFFFFF</colorMask3>
+        </defaultStyle>
+      </self>
+      <variable key="!module" value="ExtendedTransportManager" />
+    </children>
+    <children>
+      <self itemName="Line Name">
+        <transform alignment="Left" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
+          <offsetPosition x="0.645" y="3.570001" z="8.06" />
+          <offsetRotation x="-0" y="0" z="0" />
+          <scale x="0.15" y="0.15" z="1" />
+          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled.=0,000000">1</mustDraw>
+          <instanceCount>-1</instanceCount>
+          <arraySpacingData />
+          <arrayInstancesData>
+            <defaultValue x="1" y="1" z="1" />
+          </arrayInstancesData>
+        </transform>
+        <textMesh fontName="K45WE_PTVehicleModule:TrainBlindFont" rescaleHeightOnTextOverflow="true">
+          <text formulae="Game.Vehicles.Controller;m_Controller/Game.Routes.CurrentRoute;m_Route/&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetEntityName">RE22</text>
+          <MaxWidthMeters>0.45</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+          <color>408F1CFF</color>
+          <emissiveColor>72FF32FF</emissiveColor>
+          <metallic>0</metallic>
+          <smoothness>0</smoothness>
+          <emissiveIntensity>0.2589254</emissiveIntensity>
+          <emissiveExposureWeight>0</emissiveExposureWeight>
+          <coatStrength>0</coatStrength>
+          <colorMask1>FFFFFF</colorMask1>
+          <colorMask2>FFFFFF</colorMask2>
+          <colorMask3>FFFFFF</colorMask3>
+        </defaultStyle>
+      </self>
+      <variable key="!module" value="ExtendedTransportManager" />
+    </children>
+    <children>
+      <self itemName="Destination">
+        <transform alignment="Left" arrayAxisOrder="XYZ">
+          <offsetPosition x="-0.235000566" y="3.57" z="8.059999" />
+          <offsetRotation x="-0" y="0" z="0" />
+          <scale x="0.15" y="0.15" z="1" />
+          <mustDraw>1</mustDraw>
+          <instanceCount>-1</instanceCount>
+          <arraySpacingData />
+          <arrayInstancesData>
+            <defaultValue x="1" y="1" z="1" />
+          </arrayInstancesData>
+        </transform>
+        <textMesh fontName="K45WE_PTVehicleModule:TrainBlindFont" rescaleHeightOnTextOverflow="true">
+          <text formulae="Game.Vehicles.Controller;m_Controller/&amp;BelzontWE.Builtin.WEVehicleFn;GetTargetDestinationStatic">Münster(Westf) Hbf</text>
+          <MaxWidthMeters>1.2</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+          <color>408F1CFF</color>
+          <emissiveColor>72FF32FF</emissiveColor>
+          <metallic>0</metallic>
+          <smoothness>0</smoothness>
+          <emissiveIntensity>0.2589254</emissiveIntensity>
+          <emissiveExposureWeight>0</emissiveExposureWeight>
+          <coatStrength>0</coatStrength>
+          <colorMask1>FFFFFF</colorMask1>
+          <colorMask2>FFFFFF</colorMask2>
+          <colorMask3>FFFFFF</colorMask3>
+        </defaultStyle>
+      </self>
+    </children>
+  </children>
+  <children>
+    <self itemName="Back">
+      <transform alignment="Left" arrayAxisOrder="XYZ">
+        <offsetPosition x="0" y="0" z="0" />
+        <offsetRotation x="-0" y="0" z="0" />
+        <scale x="1" y="1" z="1" />
+        <mustDraw>1</mustDraw>
+        <instanceCount>-1</instanceCount>
+        <arraySpacingData />
+        <arrayInstancesData>
+          <defaultValue x="1" y="1" z="1" />
+        </arrayInstancesData>
+      </transform>
+      <matrixTransform>
+        <offsetRotation>
+          <defaultValue x="0" y="180" z="0" />
+        </offsetRotation>
+      </matrixTransform>
+    </self>
+    <children>
+      <self itemName="Line Number">
+        <transform alignment="Left" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
+          <offsetPosition x="0.645" y="3.57" z="8.06" />
+          <offsetRotation x="-0" y="0" z="0" />
+          <scale x="0.15" y="0.15" z="1" />
+          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled">1</mustDraw>
+          <instanceCount>-1</instanceCount>
+          <arraySpacingData />
+          <arrayInstancesData>
+            <defaultValue x="1" y="1" z="1" />
+          </arrayInstancesData>
+        </transform>
+        <textMesh fontName="K45WE_PTVehicleModule:TrainBlindFont" rescaleHeightOnTextOverflow="true">
+          <text formulae="Game.Vehicles.Controller;m_Controller/&amp;BelzontWE.Builtin.WEVehicleFn;GetTransportLineNumber">RE22</text>
+          <MaxWidthMeters>0.45</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+          <color>408F1CFF</color>
+          <emissiveColor>72FF32FF</emissiveColor>
+          <metallic>0</metallic>
+          <smoothness>0</smoothness>
+          <emissiveIntensity>0.2589254</emissiveIntensity>
+          <emissiveExposureWeight>0</emissiveExposureWeight>
+          <coatStrength>0</coatStrength>
+          <colorMask1>FFFFFF</colorMask1>
+          <colorMask2>FFFFFF</colorMask2>
+          <colorMask3>FFFFFF</colorMask3>
+        </defaultStyle>
+      </self>
+      <variable key="!module" value="ExtendedTransportManager" />
+    </children>
+    <children>
+      <self itemName="Line Name">
+        <transform alignment="Left" useFormulaeToCheckIfDraw="true" arrayAxisOrder="XYZ">
+          <offsetPosition x="0.645" y="3.570001" z="8.06" />
+          <offsetRotation x="-0" y="0" z="0" />
+          <scale x="0.15" y="0.15" z="1" />
+          <mustDraw formulae="&amp;BelzontWE.Builtin.WEModuleFn;IsModuleEnabled.=0,000000">1</mustDraw>
+          <instanceCount>-1</instanceCount>
+          <arraySpacingData />
+          <arrayInstancesData>
+            <defaultValue x="1" y="1" z="1" />
+          </arrayInstancesData>
+        </transform>
+        <textMesh fontName="K45WE_PTVehicleModule:TrainBlindFont" rescaleHeightOnTextOverflow="true">
+          <text formulae="Game.Vehicles.Controller;m_Controller/Game.Routes.CurrentRoute;m_Route/&amp;BelzontWE.Builtin.WEUtitlitiesFn;GetEntityName">RE22</text>
+          <MaxWidthMeters>0.45</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+          <color>408F1CFF</color>
+          <emissiveColor>72FF32FF</emissiveColor>
+          <metallic>0</metallic>
+          <smoothness>0</smoothness>
+          <emissiveIntensity>0.2589254</emissiveIntensity>
+          <emissiveExposureWeight>0</emissiveExposureWeight>
+          <coatStrength>0</coatStrength>
+          <colorMask1>FFFFFF</colorMask1>
+          <colorMask2>FFFFFF</colorMask2>
+          <colorMask3>FFFFFF</colorMask3>
+        </defaultStyle>
+      </self>
+      <variable key="!module" value="ExtendedTransportManager" />
+    </children>
+    <children>
+      <self itemName="Destination">
+        <transform alignment="Left" arrayAxisOrder="XYZ">
+          <offsetPosition x="-0.235000566" y="3.57" z="8.059999" />
+          <offsetRotation x="-0" y="0" z="0" />
+          <scale x="0.15" y="0.15" z="1" />
+          <mustDraw>1</mustDraw>
+          <instanceCount>-1</instanceCount>
+          <arraySpacingData />
+          <arrayInstancesData>
+            <defaultValue x="1" y="1" z="1" />
+          </arrayInstancesData>
+        </transform>
+        <textMesh fontName="K45WE_PTVehicleModule:TrainBlindFont" rescaleHeightOnTextOverflow="true">
+          <text formulae="Game.Vehicles.Controller;m_Controller/&amp;BelzontWE.Builtin.WEVehicleFn;GetTargetDestinationStatic">Münster(Westf) Hbf</text>
+          <MaxWidthMeters>1.2</MaxWidthMeters>
+        </textMesh>
+        <defaultStyle>
+          <color>408F1CFF</color>
+          <emissiveColor>72FF32FF</emissiveColor>
+          <metallic>0</metallic>
+          <smoothness>0</smoothness>
+          <emissiveIntensity>0.2589254</emissiveIntensity>
+          <emissiveExposureWeight>0</emissiveExposureWeight>
+          <coatStrength>0</coatStrength>
+          <colorMask1>FFFFFF</colorMask1>
+          <colorMask2>FFFFFF</colorMask2>
+          <colorMask3>FFFFFF</colorMask3>
+        </defaultStyle>
+      </self>
+    </children>
+  </children>
+</WELayout>
