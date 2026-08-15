@@ -16,8 +16,8 @@
   <PropertyGroup>
     <LangVersion>12</LangVersion>
     <IsBelzontCommonsMod>false</IsBelzontCommonsMod>
-    <ModId></ModId>
-    <Version>1.0</Version>
+    <ModId>142745</ModId>
+    <Version>1.1</Version>
     <GameVersion>1.*</GameVersion>
     <ThumbnailPath>Properties/Thumbnail.png</ThumbnailPath>
     <DisplayName>REV0's Assets Dynamic Features (WE-Addon)</DisplayName>

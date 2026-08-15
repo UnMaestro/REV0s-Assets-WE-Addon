@@ -1,8 +1,8 @@
 # REV0's Asset Dynamic WE-Addon
 
 Hello,
-this mod integrates WriteEverywhere dynamic elements on the Train Assets by [REVO](https://mods.paradoxplaza.com/authors/REV0). 
-Starting with the first Train [ALSTOM TRAXX 2 - Dostowagen](https://mods.paradoxplaza.com/mods/142699/Any)
+this mod integrates WriteEverywhere dynamic elements on the Train Assets by [REV0](https://mods.paradoxplaza.com/authors/REV0). 
+
 This Mod will expand further with every new Train released by REV0's.
 
 
@@ -21,7 +21,7 @@ This Mod will expand further with every new Train released by REV0's.
 
 ## Supported Assets
 - [ALSTOM TRAXX 2 - Dostowagen 'Allianz pro Schiene'](https://mods.paradoxplaza.com/mods/142699/Any)
-
+- [Doppelstockwagen 4th Gen - Coach Pack](https://mods.paradoxplaza.com/mods/153513/Any)
 
 ---
 
@@ -31,4 +31,4 @@ This Mod will expand further with every new Train released by REV0's.
 
 ---
 
-##  Enjoy & Share Your Feedback!
+##  Enjoy
