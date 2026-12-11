@@ -1,4 +1,4 @@
-# Version 1.1
+# Version 1.2.0
 
-## Support added for
-- Doppelstockwagen 4th Gen - Coach Pack
+## Changes
+- Layouts got updated to fit with the new Layout System

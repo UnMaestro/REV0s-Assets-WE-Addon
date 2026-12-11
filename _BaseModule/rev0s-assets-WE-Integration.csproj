@@ -17,10 +17,10 @@
     <LangVersion>12</LangVersion>
     <IsBelzontCommonsMod>false</IsBelzontCommonsMod>
     <ModId>142745</ModId>
-    <Version>1.1</Version>
+    <Version>1.2.0</Version>
     <GameVersion>1.*</GameVersion>
     <ThumbnailPath>Properties/Thumbnail.png</ThumbnailPath>
-    <DisplayName>REV0's Assets Dynamic Features (WE-Addon)</DisplayName>
+    <DisplayName>REV0's Vehicles Dynamic Displays (WE-Addon)</DisplayName>
     <ShortDescription>A WriteEverywhere Module to add Dynamic Features to REV0's Train Assets</ShortDescription>
     <ForumLink>https://forum.paradoxplaza.com/forum/threads/rev0s-assets-dynamic-features-we-addon.1919909/</ForumLink>
     <GitHubLink>https://github.com/UnMaestro/REV0s-Assets-WE-Addon</GitHubLink>

@@ -10,7 +10,7 @@ This Mod will expand further with every new Train released by REV0's.
 
 ## Features
 - Works **automatically**, you don't need any WE knowledge whatsoever!
-- Dynamic Line an Destination Boards
+- Dynamic Line and Destination Displays
 
 ---
 
@@ -22,6 +22,7 @@ This Mod will expand further with every new Train released by REV0's.
 ## Supported Assets
 - [ALSTOM TRAXX 2 - Dostowagen 'Allianz pro Schiene'](https://mods.paradoxplaza.com/mods/142699/Any)
 - [Doppelstockwagen 4th Gen - Coach Pack](https://mods.paradoxplaza.com/mods/153513/Any)
+- [Stadler FLIRT 160 DB Regio](https://mods.paradoxplaza.com/mods/157045/Any)
 
 ---
 
